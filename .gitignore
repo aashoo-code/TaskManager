@@ -1,0 +1,19 @@
+# Node modules (both frontend & backend)
+node_modules/
+Frontend/node_modules/
+Backend/node_modules/
+
+# Environment files
+.env
+Backend/.env
+
+# Build outputs
+Frontend/build/
+Backend/dist/
+
+# Logs
+*.log
+
+# IDE specific
+.vscode/
+.DS_Store
